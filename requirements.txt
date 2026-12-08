@@ -1,0 +1,6 @@
+﻿pandas
+numpy
+vaderSentiment
+mysql-connector-python
+matplotlib
+seaborn
